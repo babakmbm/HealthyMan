@@ -1,0 +1,8 @@
+# Your own numbers; see src/config.example.js
+src/config.js
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
