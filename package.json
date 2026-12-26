@@ -1,0 +1,16 @@
+{
+  "name": "healthy-man",
+  "version": "1.0.0",
+  "description": "A phone-first strength and nutrition log that runs as a Claude artifact",
+  "license": "MIT",
+  "author": "Babak Rahi",
+  "private": true,
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "python3 build.py && node tests/smoke.mjs",
+    "screenshots": "python3 build.py --example && node tests/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}
